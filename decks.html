@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173f36"><title>Геокод Казахстана — игра с колодами</title><link rel="stylesheet" href="style.css"></head>
+<body data-mode="decks">
+<header><div class="brand"><span class="compass" aria-hidden="true">✥</span><div><h1>Геокод <em>Казахстана</em></h1><span class="sub">Игра с колодами</span></div></div><nav class="modes" aria-label="Режим игры"><a class="quiet" href="index.html">Классическая игра</a><button id="rules" class="quiet">Правила игры</button></nav></header>
+<main><div class="mapcol"><div class="maphead"><h2>Карта экспедиции</h2><button class="quiet" id="zoom">Увеличить карту</button></div><div class="mapframe" id="mapframe"><div class="map"><img id="board" alt="Игровое поле в границах Казахстана с городами, животными и маршрутом на 42 клетки"><div id="tokens"></div></div></div><section id="shelf" aria-labelledby="shelftitle"><div class="shelfhead"><h2 id="shelftitle">Колоды экспедиции</h2><p id="deckhint" aria-live="polite"></p></div><div id="packs" class="packs"></div></section><div id="legend" hidden></div></div><aside id="panel" aria-live="polite"></aside></main>
+<dialog id="dialog"><div class="modalhead"><h2 id="dialogtitle"></h2><button id="close" class="quiet" aria-label="Закрыть">Закрыть</button></div><div id="dialogbody"></div></dialog>
+<script src="data.js"></script><script src="game.js"></script></body></html>
